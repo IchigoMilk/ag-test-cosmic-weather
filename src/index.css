@@ -1,0 +1,10 @@
+@layer reset, base, tokens, recipes, utilities;
+@import "@serendie/ui/styles.css";
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--sd-system-color-component-surface);
+  color: var(--sd-system-color-component-onSurface);
+  font-family: 'Inter', system-ui, sans-serif;
+}
